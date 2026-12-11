@@ -21,6 +21,7 @@ const handshakeLogo = { url: "/images/handshake-ai-logo.jpeg" };
 const blueprintLogo = { url: "/images/rutgers-blueprint-logo.png" };
 const johnsonJohnsonLogo = { url: "/images/johnson-johnson-logo.jpeg" };
 const pfizerLogo = { url: "/images/pfizer-logo.jpeg" };
+const uberLogo = { url: "/images/uber-logo.jpeg" };
 const chirpMainMenu = { url: "/images/chirp-main-menu.jpeg" };
 const chirpPoiMenu = { url: "/images/chirp-poi-menu.jpeg" };
 const studentPerformanceImage = { url: "/images/student-performance-analysis.jpeg" };
@@ -119,6 +120,14 @@ const experiences = [
       { src: chirpMainMenu.url, alt: "Chirp AI map-based main menu showing nearby family-friendly places", label: "Main menu" },
       { src: chirpPoiMenu.url, alt: "Chirp AI place details menu with reviews and recommendations", label: "Place details" },
     ],
+  },
+  {
+    role: "Independent Delivery Partner",
+    company: "Uber",
+    dates: "May 2025 — Aug 2025",
+    location: "New Jersey · On‑site",
+    logo: uberLogo.url,
+    points: ["Completed 30+ time-sensitive deliveries across Middlesex County while independently managing restaurant pickups, navigation, and customer handoffs, maintaining a 96% on-time delivery rate.", "Optimized order selection and delivery routes based on distance, traffic, pickup times, and delivery windows to efficiently coordinate multiple stages of the delivery process.", "Delivered a positive customer experience through reliable communication and careful order handling, earning repeated customer compliments for care, communication, friendly service, efficiency, and successful handoffs."],
   },
 ];
 
