@@ -35,3 +35,4 @@
 - [x] Add Pfizer AI Engineering Extern experience entry with its local logo
 - [x] Rewrite Pfizer, Blueprint, Johnson & Johnson, and Chirp AI experience bullets
 - [x] Add Uber Independent Delivery Partner experience entry with its local logo
+- [x] Update Blueprint: Dec 2026 end date, certificate and Closet Shuffle preview images, GitHub link, and final bullet
