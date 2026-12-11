@@ -38,3 +38,4 @@
 - [x] Update Blueprint: Dec 2026 end date, certificate and Closet Shuffle preview images, GitHub link, and final bullet
 - [x] Retitle Johnson & Johnson role and move the Rutgers MBS Externship Exchange note into the company line
 - [x] Retitle Chirp AI intern role, capitalize image captions, and dim the "(via …)" company notes for Pfizer and Johnson & Johnson
+- [x] Change Johnson & Johnson location type from On-site to Remote
