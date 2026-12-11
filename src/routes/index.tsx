@@ -73,7 +73,8 @@ const courses = [
 const experiences = [
   {
     role: "AI Engineering Extern",
-    company: "Pfizer via Extern",
+    company: "Pfizer",
+    companyNote: "(via Extern)",
     dates: "Nov 2026 — Present",
     location: "Remote",
     logo: pfizerLogo.url,
@@ -88,13 +89,14 @@ const experiences = [
     points: ["Selected as 1 of 30 Backend Software Engineering Fellows from hundreds of applicants across Rutgers Blueprint’s fellowship programs, joining a selective cohort focused on backend development and collaborative software engineering.", "Built backend fundamentals through hands-on workshops covering Git/GitHub, Python, SQL, client-server architecture, and HTTP, applying version control and collaborative development practices throughout the fellowship.", "Collaborated in a 5-person engineering team to develop and demonstrate Closet Shuffle, a full-stack outfit recommendation application using Python, Flask, and SQLite, integrating a weighted recommendation algorithm, real-time weather data via Open-Meteo, AI-powered clothing recognition via the Claude API, and 77 automated test functions."],
     repo: "https://github.com/SaahirT/closet-shuffle",
     screenshots: [
-      { src: blueprintCertificate.url, alt: "Rutgers Blueprint Certificate of Completion for the 9-week Backend fellowship program", label: "Certificate of completion", aspect: "3000/1688" },
-      { src: closetShufflePreview.url, alt: "Closet Shuffle preview showing a weather-based outfit recommendation for Metuchen, New Jersey", label: "Closet Shuffle preview", aspect: "1488/1712" },
+      { src: blueprintCertificate.url, alt: "Rutgers Blueprint Certificate of Completion for the 9-week Backend fellowship program", label: "Certificate of Completion", aspect: "3000/1688" },
+      { src: closetShufflePreview.url, alt: "Closet Shuffle preview showing a weather-based outfit recommendation for Metuchen, New Jersey", label: "Closet Shuffle Preview", aspect: "1488/1712" },
     ],
   },
   {
     role: "Technical Lead, Data Science Extern",
-    company: "Johnson & Johnson (via Rutgers MBS Externship Exchange)",
+    company: "Johnson & Johnson",
+    companyNote: "(via Rutgers MBS Externship Exchange)",
     dates: "Sep 2026 — Present",
     location: "New Brunswick, NJ · On‑site",
     logo: johnsonJohnsonLogo.url,
@@ -117,15 +119,15 @@ const experiences = [
     points: ["Contributed to an enterprise AI data initiative aimed at training next-generation Automatic Speech Recognition (ASR) models.", "Transcribed, verified, and annotated high-volume video and audio datasets to construct precise ground-truth training data.", "Delivered standardized, precise text-audio ground-truth to ensure high-quality dataset deliverables for downstream training pipelines."],
   },
   {
-    role: "Full Stack Software Engineer Intern",
+    role: "Full Stack Software Engineering Intern",
     company: "Chirp AI",
     dates: "Dec 2025 — Mar 2026",
     location: "San Francisco, CA · Remote",
     logo: chirpLogo.url,
     points: ["Built core mobile features for a parent-focused iOS discovery app in React Native (Expo), helping transform an early prototype into a beta product used by hundreds of parents across the Bay Area.", "Developed the main map experience using a maps API, adding category and child-age filtering to dynamically surface relevant family-friendly points of interest.", "Designed the PostgreSQL data model for users, reviews, amenities, and related app data, supporting 10+ production-ready screens across account, POI, rating, and review workflows."],
     screenshots: [
-      { src: chirpMainMenu.url, alt: "Chirp AI map-based main menu showing nearby family-friendly places", label: "Main menu", aspect: "591/1280" },
-      { src: chirpPoiMenu.url, alt: "Chirp AI place details menu with reviews and recommendations", label: "Place details", aspect: "591/1280" },
+      { src: chirpMainMenu.url, alt: "Chirp AI map-based main menu showing nearby family-friendly places", label: "Main Menu", aspect: "591/1280" },
+      { src: chirpPoiMenu.url, alt: "Chirp AI place details menu with reviews and recommendations", label: "Place Details", aspect: "591/1280" },
     ],
   },
   {
@@ -368,7 +370,7 @@ function ExperienceSection() {
         <article key={experience.role} className="relative grid grid-cols-[56px_minmax(0,1fr)] gap-5 border-b border-border py-8 first:pt-2">
           <img src={experience.logo} alt={`${experience.company} logo`} width={56} height={56} className="z-10 size-14 rounded-md border border-border object-cover" />
           <div>
-            <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between"><div><h2 className="font-display text-xl font-semibold">{experience.role}</h2><p className="mt-1 text-sm font-medium text-primary">{experience.company}</p></div><div className="text-sm text-muted-foreground md:whitespace-nowrap md:text-right"><p>{experience.dates}</p><p className="mt-1">{experience.location}</p></div></div>
+            <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between"><div><h2 className="font-display text-xl font-semibold">{experience.role}</h2><p className="mt-1 text-sm font-medium text-primary">{experience.company}{experience.companyNote && <span className="font-normal text-muted-foreground"> {experience.companyNote}</span>}</p></div><div className="text-sm text-muted-foreground md:whitespace-nowrap md:text-right"><p>{experience.dates}</p><p className="mt-1">{experience.location}</p></div></div>
             <ul className="mt-5 space-y-2">{experience.points.map((point) => <li key={point} className="flex gap-3 text-sm leading-6 text-muted-foreground"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" />{point}</li>)}</ul>
             {experience.repo && <div className="mt-5"><Button variant="outline" asChild className="text-primary hover:border-highlight hover:text-highlight"><a href={experience.repo} target="_blank" rel="noopener noreferrer" aria-label={`${experience.company} repository on GitHub`}><Github />View on GitHub<ArrowUpRight /></a></Button></div>}
             {experience.screenshots && <div className="mt-6 grid grid-cols-2 items-start gap-4 sm:max-w-sm" aria-label={`${experience.company} screenshots`}>{experience.screenshots.map((shot) => <a key={shot.label} href={shot.src} target="_blank" rel="noopener noreferrer" className="group block" aria-label={`Open ${shot.label} screenshot`}><img src={shot.src} alt={shot.alt} loading="lazy" style={{ aspectRatio: shot.aspect }} className="w-full rounded-md border border-border bg-secondary object-contain transition-colors group-hover:border-primary/60" /><span className="mt-2 block text-xs text-muted-foreground group-hover:text-primary">{shot.label} <ArrowUpRight className="inline size-3" /></span></a>)}</div>}
