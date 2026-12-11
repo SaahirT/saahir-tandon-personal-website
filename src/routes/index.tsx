@@ -103,14 +103,6 @@ const experiences = [
     points: ["Led technical standardization across a 9-person data science team, establishing shared definitions, filters, data structures, and metric logic to align parallel healthcare analytics work-streams.", "Built a Python data pipeline combining 3 years of CMS Open Payments data across General, Research, and Ownership datasets, transforming 100,000+ records into analysis-ready and quintile-based datasets.", "Developed 3 of 6 analytical metrics and built a 7-page Streamlit and Plotly dashboard integrating all team outputs into an interactive tool for exploring provider, specialty, geographic, payment, and competitive patterns."],
   },
   {
-    role: "AI Evaluation Specialist",
-    company: "Handshake AI Fellowship",
-    dates: "Sep 2026 — Oct 2026",
-    location: "San Francisco, CA · Remote",
-    logo: handshakeLogo.url,
-    points: ["Contributed to an enterprise AI model alignment initiative aimed at evaluating and benchmarking next-generation Large Language Models (LLMs).", "Designed, executed, and audited complex evaluation tasks across varied formats to benchmark model reasoning accuracy, structural consistency, and format compliance.", "Delivered structured error analysis and fine-tuning feedback to construct precise ground-truth evaluation datasets for downstream Supervised Fine-Tuning (SFT) pipelines."],
-  },
-  {
     role: "AI Data Annotation Fellow",
     company: "Handshake AI Fellowship",
     dates: "Aug 2026 — Sep 2026",

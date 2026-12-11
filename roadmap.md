@@ -39,3 +39,4 @@
 - [x] Retitle Johnson & Johnson role and move the Rutgers MBS Externship Exchange note into the company line
 - [x] Retitle Chirp AI intern role, capitalize image captions, and dim the "(via …)" company notes for Pfizer and Johnson & Johnson
 - [x] Change Johnson & Johnson location type from On-site to Remote
+- [x] Remove Handshake AI Evaluation Specialist while preserving AI Data Annotation Fellow unchanged
