@@ -103,12 +103,12 @@ const experiences = [
     points: ["Led technical standardization across a 9-person data science team, establishing shared definitions, filters, data structures, and metric logic to align parallel healthcare analytics work-streams.", "Built a Python data pipeline combining 3 years of CMS Open Payments data across General, Research, and Ownership datasets, transforming 100,000+ records into analysis-ready and quintile-based datasets.", "Developed 3 of 6 analytical metrics and built a 7-page Streamlit and Plotly dashboard integrating all team outputs into an interactive tool for exploring provider, specialty, geographic, payment, and competitive patterns."],
   },
   {
-    role: "AI Data Annotation Fellow",
+    role: "AI Evaluation and Data Specialist",
     company: "Handshake AI Fellowship",
-    dates: "Aug 2026 — Sep 2026",
+    dates: "Aug 2026 — Oct 2026",
     location: "San Francisco, CA · Remote",
     logo: handshakeLogo.url,
-    points: ["Contributed to an enterprise AI data initiative aimed at training next-generation Automatic Speech Recognition (ASR) models.", "Transcribed, verified, and annotated high-volume video and audio datasets to construct precise ground-truth training data.", "Delivered standardized, precise text-audio ground-truth to ensure high-quality dataset deliverables for downstream training pipelines."],
+    points: ["Annotated and validated multimodal video and audio datasets to generate high-quality ground-truth training data, supporting the development of AI-powered transcription and Automatic Speech Recognition (ASR) models.", "Evaluated and benchmarked generative AI image outputs against user prompts, assessing visual accuracy, contextual relevance, and instruction adherence to support model alignment.", "Provided structured human feedback and comparative evaluations to identify inconsistencies in AI-generated content, supporting model refinement and downstream training pipelines."],
   },
   {
     role: "Full Stack Software Engineering Intern",
