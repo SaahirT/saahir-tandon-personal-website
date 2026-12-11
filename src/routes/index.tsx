@@ -93,8 +93,8 @@ const experiences = [
     ],
   },
   {
-    role: "Technical Lead, Data Science Extern (Rutgers MBS Externship Exchange)",
-    company: "Johnson & Johnson",
+    role: "Technical Lead, Data Science Extern",
+    company: "Johnson & Johnson (via Rutgers MBS Externship Exchange)",
     dates: "Sep 2026 — Present",
     location: "New Brunswick, NJ · On‑site",
     logo: johnsonJohnsonLogo.url,
