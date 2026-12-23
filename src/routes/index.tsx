@@ -104,8 +104,8 @@ const experiences = [
     logo: johnsonJohnsonLogo.url,
     points: ["Led technical standardization across a 9-person data science team, establishing shared definitions, filters, data structures, and metric logic to align parallel healthcare analytics work-streams.", "Built a Python data pipeline combining 3 years of CMS Open Payments data across General, Research, and Ownership datasets, transforming 100,000+ records into analysis-ready and quintile-based datasets.", "Developed 3 of 6 analytical metrics and built a 7-page Streamlit and Plotly dashboard integrating all team outputs into an interactive tool for exploring provider, specialty, geographic, payment, and competitive patterns."],
     screenshots: [
-      { src: johnsonJohnsonBestPresentation.url, alt: "Best Presentation certificate awarded to Saahir Tandon for the Johnson & Johnson Fall 2026 MBS Externship Exchange", label: "Best Presentation", aspect: "4/3" },
-      { src: johnsonJohnsonLeadershipCertificate.url, alt: "Certificate of Leadership awarded to Saahir Tandon for the Johnson & Johnson Fall 2026 MBS Externship Exchange", label: "Certificate of Leadership", aspect: "4/3" },
+      { src: johnsonJohnsonBestPresentation.url, alt: "Best Final Presentation Certificate awarded to Saahir Tandon for the Johnson & Johnson Fall 2026 MBS Externship Exchange", label: "Best Final Presentation Certificate", aspect: "4/3" },
+      { src: johnsonJohnsonLeadershipCertificate.url, alt: "Technical Lead Certificate awarded to Saahir Tandon for the Johnson & Johnson Fall 2026 MBS Externship Exchange", label: "Technical Lead Certificate", aspect: "4/3" },
     ],
   },
   {
