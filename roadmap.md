@@ -41,3 +41,4 @@
 - [x] Change Johnson & Johnson location type from On-site to Remote
 - [x] Remove Handshake AI Evaluation Specialist while preserving AI Data Annotation Fellow unchanged
 - [x] Update the remaining Handshake role to AI Evaluation and Data Specialist, Aug 2026 — Oct 2026, with the supplied bullets
+- [x] Add the Best Presentation and Certificate of Leadership documents to the Johnson & Johnson experience
