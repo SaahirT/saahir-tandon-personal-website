@@ -96,13 +96,13 @@ const experiences = [
     ],
   },
   {
-    role: "Technical Lead, Data Science Extern",
+    role: "Data Science Extern (Technical Lead)",
     company: "Johnson & Johnson",
     companyNote: "(via Rutgers MBS Externship Exchange)",
     dates: "Sep 2026 — Present",
     location: "New Brunswick, NJ · Remote",
     logo: johnsonJohnsonLogo.url,
-    points: ["Led technical standardization across a 9-person data science team, establishing shared definitions, filters, data structures, and metric logic to align parallel healthcare analytics work-streams.", "Built a Python data pipeline combining 3 years of CMS Open Payments data across General, Research, and Ownership datasets, transforming 100,000+ records into analysis-ready and quintile-based datasets.", "Developed 3 of 6 analytical metrics and built a 7-page Streamlit and Plotly dashboard integrating all team outputs into an interactive tool for exploring provider, specialty, geographic, payment, and competitive patterns."],
+    points: ["Built a 6-page Streamlit dashboard with interactive Plotly visualizations, HCP/HCO filters, and CSV exports, consolidating 6 analytical metrics to support competitive outreach analysis for J&J MedTech.", "Processed 2.67M CMS Open Payments records (2023–2025) using Python and Pandas, preparing standardized HCP/HCO datasets for cross-company analysis and quintile-based segmentation.", "Led technical development within a 9-person team, standardizing data definitions and contributing to 3 of 6 analytical metrics using Python to identify physician engagement patterns and competitive opportunities."],
     screenshots: [
       { src: johnsonJohnsonBestPresentation.url, alt: "Best Final Presentation Certificate awarded to Saahir Tandon for the Johnson & Johnson Fall 2026 MBS Externship Exchange", label: "Best Final Presentation Certificate", aspect: "4/3" },
       { src: johnsonJohnsonLeadershipCertificate.url, alt: "Technical Lead Certificate awarded to Saahir Tandon for the Johnson & Johnson Fall 2026 MBS Externship Exchange", label: "Technical Lead Certificate", aspect: "4/3" },
