@@ -43,3 +43,4 @@
 - [x] Update the remaining Handshake role to AI Evaluation and Data Specialist, Aug 2026 — Oct 2026, with the supplied bullets
 - [x] Add the Best Final Presentation Certificate and Technical Lead Certificate to the Johnson & Johnson experience
 - [x] Update the Johnson & Johnson title and replace its bullets with the supplied LaTeX content
+- [x] Update the Chirp AI title and replace its bullets with the supplied LaTeX content

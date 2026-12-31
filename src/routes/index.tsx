@@ -117,12 +117,12 @@ const experiences = [
     points: ["Annotated and validated multimodal video and audio datasets to generate high-quality ground-truth training data, supporting the development of AI-powered transcription and Automatic Speech Recognition (ASR) models.", "Evaluated and benchmarked generative AI image outputs against user prompts, assessing visual accuracy, contextual relevance, and instruction adherence to support model alignment.", "Provided structured human feedback and comparative evaluations to identify inconsistencies in AI-generated content, supporting model refinement and downstream training pipelines."],
   },
   {
-    role: "Full Stack Software Engineering Intern",
+    role: "Full-Stack Software Engineering Intern",
     company: "Chirp AI",
     dates: "Dec 2025 — Mar 2026",
     location: "San Francisco, CA · Remote",
     logo: chirpLogo.url,
-    points: ["Built core mobile features for a parent-focused iOS discovery app in React Native (Expo), helping transform an early prototype into a beta product used by hundreds of parents across the Bay Area.", "Developed the main map experience using a maps API, adding category and child-age filtering to dynamically surface relevant family-friendly points of interest.", "Designed the PostgreSQL data model for users, reviews, amenities, and related app data, supporting 10+ production-ready screens across account, POI, rating, and review workflows."],
+    points: ["Helped transform a web prototype into a beta-ready iOS app, contributing 36 merged pull requests on a 3-engineer team using TypeScript, React Native, and Expo.", "Enhanced map-based discovery across 9 location categories by implementing interactive markers, category filtering, and place-submission workflows using TypeScript, React Native Maps, and Supabase.", "Implemented 4 authentication capabilities—email sign-up/login, persistent login state, deep-linked password recovery, and live-session validation—using TypeScript, Supabase Auth, Zustand, and Expo SecureStore."],
     screenshots: [
       { src: chirpMainMenu.url, alt: "Chirp AI map-based main menu showing nearby family-friendly places", label: "Main Menu", aspect: "591/1280" },
       { src: chirpPoiMenu.url, alt: "Chirp AI place details menu with reviews and recommendations", label: "Place Details", aspect: "591/1280" },
