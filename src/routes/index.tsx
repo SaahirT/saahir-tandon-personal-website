@@ -80,7 +80,7 @@ const experiences = [
     dates: "Nov 2026 — Present",
     location: "Remote",
     logo: pfizerLogo.url,
-    points: ["Developing an AI-powered document intelligence pipeline to automate review of 100+ page pharmaceutical vendor files, extracting critical dates, classifying document types, and flagging outdated compliance documentation.", "Building OCR and RAG-based workflows using Python, Tesseract, PaddleOCR, LlamaIndex, and open-source LLMs to transform scanned pharmaceutical documents into structured, searchable data for compliance teams.", "Evaluating document extraction, retrieval, and classification performance to optimize model accuracy and reduce manual QA workflows, helping identify documentation issues before they contribute to regulatory and drug-approval delays."],
+    points: ["Engineered an end-to-end Python document processing pipeline using PyMuPDF, PaddleOCR, and OpenAI GPT-OSS 120B (via Groq) to extract text, segment documents, and classify digital and scanned pharmaceutical PDFs.", "Implemented a RAG architecture using LangChain recursive chunking, Hugging Face BGE embeddings, and LlamaIndex vector search, enabling semantic retrieval of relevant pharmaceutical information for grounded LLM responses.", "Developed an interactive Gradio web application supporting multi-PDF uploads, session-specific indexing, and conversational document Q&A with page-level citations and similarity scores for source verification."],
   },
   {
     role: "Backend Software Engineering Fellow",
